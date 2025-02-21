@@ -7,8 +7,6 @@ You need to host your Laravel API on a server so your React Native app can commu
 
 #### ✅ **Options for Deploying Laravel Backend**
 - **VPS (Recommended for full control)**: DigitalOcean, Linode, AWS EC2, Vultr.
-- **Shared Hosting**: cPanel hosting (supports Laravel but limited).
-- **PaaS (Easy setup)**: Laravel Forge, Heroku, Railway.
 - **Cloud Services**: AWS, Google Cloud, Azure.
 
 #### ✅ **Steps to Deploy Laravel API**
@@ -24,12 +22,12 @@ You need to host your Laravel API on a server so your React Native app can commu
    ```sh
    chmod -R 775 storage bootstrap/cache
    ```
-7. **Set up a web server** (Nginx or Apache).
+7. **Set up a web server** (Apache).
 8. **Use Supervisor** (for queue jobs if needed).
 9. **Setup SSL (HTTPS)** with Let's Encrypt.
 
 #### ✅ **API Hosting Suggestions**
-- **Database**: MySQL/PostgreSQL (AWS RDS, DigitalOcean DB).
+- **Database**: MySQL
 - **Storage**: AWS S3 (for images/files).
 - **Authentication**: Laravel Sanctum for mobile API tokens.
 
