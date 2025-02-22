@@ -17,7 +17,7 @@ When a user clicks **"Login with Telegram"**, Telegram sends their **user ID, na
    ```
    /mybots
    ```
-3. Select your bot, then go to **Bot Settings → Allow Login Widget** and enable it.  
+3. Select your bot, then go to **Bot Settings → Allow Login Widget** and enable it.  ( if you don't see it , just use /setdomain commnad )
 4. Copy your **Bot Token**, you’ll need it for Laravel.  
 
 ---
